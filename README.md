@@ -13,4 +13,4 @@ I'm a B.Tech student passionate about development and learning new technologies
 - 🔹 API Integration Practice## 🚀 Current Focus
 - Building projects  
 - Contributing to Open Source
-- ⚡ Fun fact: Trying to stay consistent and improve every day 
+- ⚡ Fun fact: Trying to stay consistent and improve every day
